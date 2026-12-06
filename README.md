@@ -15,3 +15,7 @@ Open index.html locally or serve the repository with `python3 -m http.server 800
 Candidate name and progress stay in browser storage. This public static implementation includes only original practice material; it cannot hide its bundled questions or answer keys from browser inspection. No uploaded exam material is included. A private authorized bank would require an authenticated backend.
 
 [Official AWS exam guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03.html)
+
+## Current bank
+
+100 independently authored questions across the four domains. Each exam samples 20 security, 17 resilience, 15 performance and 13 cost questions without replacement, then shuffles question and option order. The immediately previous membership is excluded in the same browser. Different users can still coincidentally receive overlapping selections; no cross-user tracking is performed.
