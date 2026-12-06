@@ -36,3 +36,7 @@ End session / Exit is available during the exam and pre-submission review. End a
 ## Website navigation and learning path
 
 The site now includes Home, Study topics, Learning path, Architecture, Labs, Revision, Practice exam, Score history and Resources tabs. Hash-based routes work on static Netlify hosting and support browser Back/Forward and direct links. Exam question routes use zero-based URL indices; the interface displays one-based question numbers. The 28-day suggested study plan stores checklist completion in localStorage. The roadmap, architecture patterns, labs and service-selection reference are adapted from the maintainer's original roadmap repository. Expanded design-reasoning notes and daily exercises are independently authored suggestions, not completed labs. Active exam timers continue while browsing study pages; submitted exams cannot be reopened as active attempts via browser navigation.
+
+## Schedule an exam
+
+The Schedule an exam tab links to the official Pearson VUE AWS booking page and walks through sign-in, Exam Registration, selecting SAA-C03, delivery options, appointment and payment confirmation. The visual guides are non-interactive illustrative mockups, not official forms; the site never collects credentials or payment. Screens and availability can change. Official references: https://www.pearsonvue.com/us/en/aws.html and https://aws.amazon.com/certification/certification-prep/testing/.
