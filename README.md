@@ -1,21 +1,26 @@
 # AWS Solutions Architect Associate | Quiz Studio
 
-Independent practice simulator for SAA-C03, maintained by Sai Srivatsa Thangallapelly. Original educational questions only; no official or recalled exam content, third-party question dumps, or source PDFs.
+A free, no-login, independent learning website maintained by Sai Srivatsa Thangallapelly.
 
-## Experience
+## Study and practice
 
-Enter a candidate name, start a randomized 65-question exam, complete it within 140 minutes, flag questions, review incomplete responses, submit, and review your score and explanations. Each new exam draws from a larger bank rather than using predefined sets.
+- Twelve topic-wise technical modules covering architecture concepts and linked AWS documentation.
+- Candidate-name entry only when starting a test.
+- Randomized 65-question examinations drawn from 100 independently authored educational questions.
+- Extended 140-minute countdown, multi-answer questions, flags, final review and submission.
+- Separate score summary, domain breakdown, and detailed answer review with explanations and filters.
+- Browser-local progress and results; no account, server-side collection or tracking.
 
-The standard AWS exam duration is 130 minutes; this simulator uses an optional extended practice duration of 140 minutes. Scores are raw practice percentages, not AWS scaled scores.
+AWS's standard exam duration is 130 minutes; this simulator uses 140 minutes for extended practice. Practice percentages are not official AWS scaled scores.
 
-## Run
+## Deploy on Netlify
 
-Open index.html locally or serve the repository with `python3 -m http.server 8000`. To publish, enable GitHub Pages from main / (root). Deployment is not enabled by this commit.
+Import this GitHub repository in Netlify. Select the main branch. No build command is required; publish directory is "." (repository root). The included netlify.toml configures deployment and basic response headers. The site is static. Netlify deployment must be performed separately.
 
-Candidate name and progress stay in browser storage. This public static implementation includes only original practice material; it cannot hide its bundled questions or answer keys from browser inspection. No uploaded exam material is included. A private authorized bank would require an authenticated backend.
+To run locally: open index.html or run `python3 -m http.server 8000`.
 
-[Official AWS exam guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03.html)
+## Content and privacy
 
-## Current bank
+The public demo contains only original practice material. The bundled question bank is publicly inspectable in source code and browser tools. No uploaded PDF, third-party exam dump, or copied answer collection is included. A protected authorized question bank requires a server-side data store and access controls; a public no-login static site cannot guarantee secrecy.
 
-100 independently authored questions across the four domains. Each exam samples 20 security, 17 resilience, 15 performance and 13 cost questions without replacement, then shuffles question and option order. The immediately previous membership is excluded in the same browser. Different users can still coincidentally receive overlapping selections; no cross-user tracking is performed.
+Study content is adapted from the maintainer's [SAA-C03 roadmap](https://github.com/saisrivatsat/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Roadmap). See the [official AWS exam guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03.html) and [AWS certification preparation](https://aws.amazon.com/certification/certification-prep/) for current coverage and official learning resources. Independent educational project, not affiliated with AWS or Pearson VUE.

@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+private/
+*.pdf
+node_modules/
+.netlify/
