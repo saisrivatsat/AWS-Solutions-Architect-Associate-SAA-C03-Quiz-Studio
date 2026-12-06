@@ -6,7 +6,7 @@ A free, no-login, independent learning website maintained by Sai Srivatsa Thanga
 
 - Twelve topic-wise technical modules covering architecture concepts and linked AWS documentation.
 - Candidate-name entry only when starting a test.
-- Randomized 65-question examinations drawn from 100 independently authored educational questions.
+- Randomized 65-question examinations drawn from 400 independently authored educational questions.
 - Extended 140-minute countdown, multi-answer questions, flags, final review and submission.
 - Separate score summary, domain breakdown, and detailed answer review with explanations and filters.
 - Browser-local progress and results; no account, server-side collection or tracking.
@@ -24,3 +24,7 @@ To run locally: open index.html or run `python3 -m http.server 8000`.
 The public demo contains only original practice material. The bundled question bank is publicly inspectable in source code and browser tools. No uploaded PDF, third-party exam dump, or copied answer collection is included. A protected authorized question bank requires a server-side data store and access controls; a public no-login static site cannot guarantee secrecy.
 
 Study content is adapted from the maintainer's [SAA-C03 roadmap](https://github.com/saisrivatsat/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Roadmap). See the [official AWS exam guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03.html) and [AWS certification preparation](https://aws.amazon.com/certification/certification-prep/) for current coverage and official learning resources. Independent educational project, not affiliated with AWS or Pearson VUE.
+
+## Expanded bank
+
+400 items: Security: 122, Resilience: 102, Performance: 96, Cost: 80. The 300 added items are original concept checks in 75 four-option topic families, with a distinct requirement and explanation for each. The engine prioritizes unseen questions, avoids the immediately preceding exam where possible, and limits same-family overlap when enough alternatives exist. Browser-local history is not shared across users. Original study references: [AWS exam guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03.html) and [Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/). No uploaded exam dump was used. Structural and runtime tests do not constitute independent technical certification of every answer.

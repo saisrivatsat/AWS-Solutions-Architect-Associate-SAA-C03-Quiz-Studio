@@ -6,13 +6,14 @@ function shuffle(items, random=Math.random){
   for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
   return a;
 }
-function start(bank,mode,minutes,now=Date.now(),random=Math.random,previous=[]){
+function start(bank,mode,minutes,now=Date.now(),random=Math.random,previous=[],seen=[]){
   const quota={Security:20,Resilience:17,Performance:15,Cost:13};
   let chosen=[];
   const signature=ids=>ids.slice().sort().join('|');
-  const prev=signature(previous);
+  const prev=signature(previous); const prior=new Set(previous),visited=new Set(seen);
+  function select(d,n){const candidates=shuffle(bank.filter(q=>q.domain===d),random);const rank=q=>prior.has(q.id)?2:visited.has(q.id)?1:0; candidates.sort((a,b)=>rank(a)-rank(b)); const picked=[],families=new Set();for(const q of candidates){if(picked.length===n)break;if(q.family&&families.has(q.family))continue;picked.push(q);if(q.family)families.add(q.family);}if(picked.length<n){for(const q of candidates){if(picked.length===n)break;if(!picked.includes(q))picked.push(q);}}return picked; }
   for(let attempt=0;attempt<12;attempt++){
-    chosen=shuffle(Object.entries(quota).flatMap(([d,n])=>shuffle(bank.filter(q=>q.domain===d),random).slice(0,n)),random);
+    chosen=shuffle(Object.entries(quota).flatMap(([d,n])=>select(d,n)),random);
     if(signature(chosen.map(q=>q.id))!==prev)break;
   }
   if(signature(chosen.map(q=>q.id))===prev){
