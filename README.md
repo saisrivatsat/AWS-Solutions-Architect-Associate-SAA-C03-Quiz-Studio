@@ -17,7 +17,29 @@ AWS's standard exam duration is 130 minutes; this simulator uses 140 minutes for
 
 Import this GitHub repository in Netlify. Select the main branch. No build command is required; publish directory is "." (repository root). The included netlify.toml configures deployment and basic response headers. The site is static. Netlify deployment must be performed separately.
 
-To run locally: open index.html or run `python3 -m http.server 8000`.
+## Run locally
+
+Clone the repository and start a local static server from its root. No build step or package installation is needed if Python 3 is available.
+
+```bash
+git clone https://github.com/saisrivatsat/AWS-Solutions-Architect-Associate-SAA-C03-Quiz-Studio.git
+cd AWS-Solutions-Architect-Associate-SAA-C03-Quiz-Studio
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8000/ in a JavaScript-enabled browser. Stop the server with Ctrl+C. If port 8000 is already in use, select another port and use the matching URL. Serving the files over HTTP is preferable to opening `index.html` directly because browser storage behavior for local files can vary.
+
+### Manual smoke-test checklist
+
+Before publishing a change to the static site:
+
+- Open the home page, then follow Study topics and Learning path navigation; use Back and Forward to confirm hash navigation works.
+- Start a practice attempt with a sample name, flag an item, select an answer, and confirm the review screen retains the state.
+- Submit a practice attempt and inspect the score summary and answer explanations.
+- Reload the site in the same browser and confirm the score history is available; a fresh private browsing session should not be assumed to share that history.
+- Check the exam and review screens at a narrow mobile viewport.
+
+This checklist is for manual testing; it is not a record of completed tests.
 
 ## Content and privacy
 
